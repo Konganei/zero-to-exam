@@ -1,0 +1,7 @@
+interface:
+  display_name: "拍题精通导师"
+  short_description: "拍题后从零基础讲透考点、题型与练习"
+  default_prompt: "使用 $exam-mastery-tutor 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
